@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "DBConnection",
+      "request": "launch",
+      "mainClass": "util.DBConnection",
+      "projectName": "nextgen-banking-app",
+      "classPaths": ["bin", "lib/*"]
+    },
+    {
+      "type": "java",
+      "name": "Run Main (Console)",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "nextgen-banking-app",
+      "classPaths": ["bin", "lib/*"]
+    },
+    {
+      "type": "java",
+      "name": "Run MainFX (GUI / Local & Codespaces)",
+      "request": "launch",
+      "mainClass": "view.MainFX",
+      "projectName": "nextgen-banking-app",
+      "vmArgs": "--module-path ./javafx-sdk-21.0.2/lib --add-modules javafx.controls,javafx.fxml",
+      "classPaths": ["bin", "lib/*"]
+    }
+  ]
+}

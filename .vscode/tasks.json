@@ -1,0 +1,38 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile JavaFX App",
+            "type": "shell",
+            "command": "javac",
+            "args": [
+                "-d",
+                "bin",
+                "$(find src -name '*.java')"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Run JavaFX App",
+            "type": "shell",
+            "command": "java",
+            "args": [
+                "--module-path",
+                "./javafx-sdk-21.0.2/lib",
+                "--add-modules",
+                "javafx.controls,javafx.fxml",
+                "-cp",
+                "bin",
+                "Main"
+            ],
+            "group": "build",
+            "dependsOn": "Compile JavaFX App",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "shared"
+            }
+        }
+    ]
+}
